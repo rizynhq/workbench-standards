@@ -1,0 +1,25 @@
+api.md
+  s_5712469d5df632::t_54713ba0e1b02e 1-10
+frontend.md
+  s_5712469d5df632::t_b3394c7f82b883 1-11
+n-plus-one-queries.md
+  s_5712469d5df632::t_49aa036915b22e 1-3
+security.md
+  s_5712469d5df632::t_93d7b59dfc2446 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5cc57f7c4722c8a3dca1acf6c2379fe2971713c3",
+  "prompts": {},
+  "sessions": {
+    "s_5712469d5df632": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5f096e8a-0629-421c-9732-c9ff14fd6a4f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Sturgill <chris@thesturgills.com>"
+    }
+  }
+}
