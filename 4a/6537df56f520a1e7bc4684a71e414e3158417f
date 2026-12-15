@@ -1,0 +1,16 @@
+idempotency.md
+  h_7f1b1bca3a6a92 1-10
+performance.md
+  h_7f1b1bca3a6a92 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4a6537df56f520a1e7bc4684a71e414e3158417f",
+  "prompts": {},
+  "humans": {
+    "h_7f1b1bca3a6a92": {
+      "author": "Chris Sturgill <chris@thesturgills.com>"
+    }
+  }
+}
